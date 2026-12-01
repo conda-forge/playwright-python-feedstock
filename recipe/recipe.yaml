@@ -18,7 +18,7 @@ source:
     - driver.patch      # Fix playwright nodejs location
 
 build:
-  number: 0
+  number: 1
   noarch: python
   python:
     entry_points:
@@ -39,7 +39,6 @@ requirements:
   run:
     - greenlet >=3.1.1,<4
     - playwright
-    - pyee >=13,<14
     - python >=${{ python_min }}
 
 tests:
