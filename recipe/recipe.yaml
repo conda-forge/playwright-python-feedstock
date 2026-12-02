@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.65.2"
+  version: "1.65.3"
   python_check_max: "3.14"
 
 package:
@@ -11,14 +11,14 @@ package:
 
 source:
   url: https://github.com/Microsoft/playwright-python/archive/v${{ version }}.tar.gz
-  sha256: ac581e9dbaae23ce1613f9e074eb6a1c921443d1941b98a62c278e1d6463da66
+  sha256: e139181de6970536ef141efcb0f3e7e6f2129ec51bf711ef60099e2e13db74bc
   patches:
     - auditwheel.patch  # auditwheel is only available for linux, so we remove it from the build requirements
     - setup.patch       # Disable download of binaries
     - driver.patch      # Fix playwright nodejs location
 
 build:
-  number: 1
+  number: 0
   noarch: python
   python:
     entry_points:
