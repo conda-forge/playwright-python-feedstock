@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.65.3"
+  version: "1.66.0"
   python_check_max: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/Microsoft/playwright-python/archive/v${{ version }}.tar.gz
-  sha256: e139181de6970536ef141efcb0f3e7e6f2129ec51bf711ef60099e2e13db74bc
+  sha256: 289640a34953e7011f3f7150ff43a966af64b741e8089d2f0b014e293aa324e3
   patches:
     - auditwheel.patch  # auditwheel is only available for linux, so we remove it from the build requirements
     - setup.patch       # Disable download of binaries
